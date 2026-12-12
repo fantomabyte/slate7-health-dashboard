@@ -4,6 +4,12 @@ A local, self-hosted monitoring dashboard for the GL.iNet Slate 7 (GL-BE3600).
 Python runs on a Linux workstation, collecting telemetry over SSH and storing
 history in SQLite. The browser interface is embedded in the application.
 
+## Dashboard Preview
+
+![Slate 7 Health Dashboard](docs/images/dashboard.png)
+
+*Demonstration screenshot using synthetic telemetry.*
+
 ## Features
 
 - CPU, memory, temperature, fan RPM/output, storage and uptime
