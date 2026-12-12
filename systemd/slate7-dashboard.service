@@ -1,0 +1,14 @@
+[Unit]
+Description=GL.iNet Slate 7 Health Dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/slate7-dashboard/config.env
+ExecStart=/usr/bin/python3 %h/.local/share/slate7-dashboard/slate7_dashboard.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
